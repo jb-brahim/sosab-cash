@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+logs/
+coverage/
+*.log
+*.xlsx
+*.xls
+*.csv
+*.pdf
+.DS_Store
+Thumbs.db

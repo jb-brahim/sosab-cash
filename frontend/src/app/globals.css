@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F6F7F4;
+  --foreground: #132219;
+  --pine-950: #0A1C14;
+  --pine-900: #0E271C;
+  --pine-850: #143828;
+  --pine-800: #194633;
+  --pine-700: #235B43;
+  --sage-circle: #EBF0EA;
+  --sage-circle-hover: #DFE7DE;
+  --sage-badge: #EBF4EE;
+  --sage-badge-text: #194732;
+  --sage-muted: #6E8074;
+  --sage-border: #E8ECE6;
+  --mint-accent: #2EC47D;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-in {
+  animation: fadeSlideUp 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Hide scrollbars cleanly on horizontal pill bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD9CE;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9BB0A1;
+}
